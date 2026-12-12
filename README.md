@@ -11,3 +11,6 @@
 ## Сборка и запуск
     mvn clean package
     java -jar target/java-labs6-1.0-SNAPSHOT.jar
+
+## Примечание
+Собрано через maven-shade-plugin в fat JAR.
